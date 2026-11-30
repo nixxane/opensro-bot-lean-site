@@ -123,10 +123,20 @@
             <input id="release-search" type="search" placeholder="Search a version, feature or message…" autocomplete="off" aria-label="Search releases" data-release-search>
             <button class="search__clear" type="button" data-search-clear hidden aria-label="Clear search"><svg class="icon"><use href="#i-close"/></svg></button>
           </div>
-          <span class="release-count" data-release-count aria-live="polite">178 releases</span>
+          <span class="release-count" data-release-count aria-live="polite">179 releases</span>
         </div>
         <section id="patch-notes">
         <h2 class="visually-hidden">All releases</h2>
+      <article class="release" id="v1-2-296">
+        <h3><a href="https://github.com/nixxane/opensro-bot-lean/releases/tag/v1.2.296">1.2.296</a> &middot; Weapons always come back after a buff swap</h3>
+        <ul>
+          <li>The game now refuses weapon changes while a skill is still being cast. The bot took one such refusal as &ldquo;this weapon can never be worn&rdquo;, so a character could keep fighting with its buff weapon (a rogue with the cleric rod and shield, for example). A refused change is now tried again, and a weapon that was worn before is never given up: hunting goes on and the swap back is tried again after 30 seconds.</li>
+          <li>Daggers count as two-handed, like in the game. The bot tried to wear a shield with them, which took the daggers off again.</li>
+          <li>A page reload, a lost connection or a settings change in the middle of a swap no longer makes the buff weapon the combat weapon. The bot remembers what to put back, and keeps that gear from being sold, stored or dropped meanwhile.</li>
+          <li>A bag that fills up during a swap, or loot landing in the slot meant for the shield, no longer stops the hunt. Weapons the game refused are tried again after a level up.</li>
+          <li>Tested in simulation against the game server&rsquo;s own equip rules, not in a live game.</li>
+        </ul>
+      </article>
       <article class="release" id="v1-2-295">
         <h3><a href="https://github.com/nixxane/opensro-bot-lean/releases/tag/v1.2.295">1.2.295</a> &middot; Big settings backups import again, with their positions</h3>
         <ul>
