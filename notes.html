@@ -123,10 +123,20 @@
             <input id="release-search" type="search" placeholder="Search a version, feature or message…" autocomplete="off" aria-label="Search releases" data-release-search>
             <button class="search__clear" type="button" data-search-clear hidden aria-label="Clear search"><svg class="icon"><use href="#i-close"/></svg></button>
           </div>
-          <span class="release-count" data-release-count aria-live="polite">179 releases</span>
+          <span class="release-count" data-release-count aria-live="polite">180 releases</span>
         </div>
         <section id="patch-notes">
         <h2 class="visually-hidden">All releases</h2>
+      <article class="release" id="v1-2-297">
+        <h3><a href="https://github.com/nixxane/opensro-bot-lean/releases/tag/v1.2.297">1.2.297</a> &middot; No more stops for a gear check after a weapon swap</h3>
+        <ul>
+          <li>After a long session the bot could stop and ask you to check the gear: a click in the game, an open shop or trade window, or a weapon change the game never answered in the middle of a buff swap was enough. Now hunting goes on, and the combat gear goes back on by itself once that is over (after a click: after the manual control pause).</li>
+          <li>Arrows or bolts that ran out during a swap no longer stop it: the bow or crossbow goes back on without them. A buff weapon that is gone just ends the swap.</li>
+          <li>After a reconnect, hunting and walking back can start while the gear is still being put back.</li>
+          <li>The bot still stops and asks when you change your own weapon or shield in the middle of a swap, or when the combat weapon is gone.</li>
+          <li>Tested in simulation, not in a live game.</li>
+        </ul>
+      </article>
       <article class="release" id="v1-2-296">
         <h3><a href="https://github.com/nixxane/opensro-bot-lean/releases/tag/v1.2.296">1.2.296</a> &middot; Weapons always come back after a buff swap</h3>
         <ul>
