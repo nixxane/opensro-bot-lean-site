@@ -127,6 +127,15 @@
         </div>
         <section id="patch-notes">
         <h2 class="visually-hidden">All releases</h2>
+      <article class="release" id="v1-2-298">
+        <h3><a href="https://github.com/nixxane/opensro-bot-lean/releases/tag/v1.2.298">1.2.298</a> &middot; Town trips end at the potion merchant and reverse right there</h3>
+        <ul>
+          <li>Town trips now go warehouse, repair merchant, then potion merchant, and use the Reverse Return Scroll right where the potion merchant stands. Before, the repair merchant came last, so in Jangan the bot crossed the whole plaza after buying potions and could get stuck by the fountain on the way.</li>
+          <li>With bag selling on and a full bag, the repair merchant still comes first so there is room to buy; the potion merchant stays last.</li>
+          <li>The trip pictures on the Town page follow the new order.</li>
+          <li>If your bot still walks to the world statue to reverse, it is older than 1.2.294: update it (Tampermonkey: Utilities &rarr; Check for userscript updates, or reinstall from this site).</li>
+        </ul>
+      </article>
       <article class="release" id="v1-2-297">
         <h3><a href="https://github.com/nixxane/opensro-bot-lean/releases/tag/v1.2.297">1.2.297</a> &middot; No more stops for a gear check after a weapon swap</h3>
         <ul>
