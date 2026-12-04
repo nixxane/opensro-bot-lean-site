@@ -127,6 +127,15 @@
         </div>
         <section id="patch-notes">
         <h2 class="visually-hidden">All releases</h2>
+      <article class="release" id="v1-2-301">
+        <h3><a href="https://github.com/nixxane/opensro-bot-lean/releases/tag/v1.2.301">1.2.301</a> &middot; Coordinates and lure work in caves</h3>
+        <ul>
+          <li>Map tab: <strong>Get position</strong>, <strong>Copy</strong>, <strong>Set spot</strong> and <strong>Set actual position</strong> now work inside dungeons too. There X / Y are the dungeon&rsquo;s own, as the game&rsquo;s minimap shows them, and a spot is saved on the floor you are on. Before, they said &ldquo;coordinates unavailable&rdquo;.</li>
+          <li>Lure now walks in caves. Before, it waited forever for outdoor collision data, so a lure character stood still in the Jangan dungeon or Donwhang Cave. Walking back to the hunting spot inside a cave works the same way now.</li>
+          <li>In a cave the bot walks straight to each point and the game handles the walls, like a click. A pull point on another tomb floor is not walked to.</li>
+          <li>Tested in simulation, not yet on a live character in a cave. Pull points between walls may need to be placed with a clear line from the hunting spot.</li>
+        </ul>
+      </article>
       <article class="release" id="v1-2-300">
         <h3><a href="https://github.com/nixxane/opensro-bot-lean/releases/tag/v1.2.300">1.2.300</a> &middot; Map for the Jangan dungeon</h3>
         <ul>
