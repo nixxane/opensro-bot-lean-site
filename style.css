@@ -1,15 +1,33 @@
-:root { color-scheme: light dark; --dim: #777; --line: #8884; }
-body { max-width: 46em; margin: 0 auto; padding: 1em; font: 1em/1.5 system-ui, sans-serif; }
+:root { color-scheme: light dark; --dim: #595959; --line: #8886; --link: #0a55b5; --brand: #263f31; --brand-ink: #dfc999; }
+@media (prefers-color-scheme: dark) { :root { --dim: #a8a8a8; --link: #8ab4f8; } }
+body { max-width: 46em; margin: 0 auto; padding: 1em; font: 1em/1.55 system-ui, sans-serif; overflow-wrap: break-word; }
+a { color: var(--link); }
+:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
 header, footer { margin: 0 0 1.5em; color: var(--dim); }
-footer { margin: 2em 0 0; padding-top: 1em; border-top: 1px solid var(--line); }
+footer { margin: 2.5em 0 0; padding-top: 1em; border-top: 1px solid var(--line); font-size: .9em; }
+footer p { margin: .5em 0 0; }
+nav { display: flex; flex-wrap: wrap; gap: .3em 1.2em; margin: 1em 0; }
+header nav { margin: 0; }
+nav [aria-current] { color: inherit; font-weight: 600; text-decoration: none; }
 img { max-width: 100%; height: auto; }
-h2[id], #patch-notes > h2 { padding-top: .5em; border-top: 1px solid var(--line); }
-h3 { font-size: 1em; }
-nav { margin: 1em 0; }
+h1 { margin: .5em 0 .4em; font-size: 1.9em; line-height: 1.2; }
+h2 { margin: 1.6em 0 .5em; font-size: 1.35em; line-height: 1.25; }
+h2[id], #patch-notes > h2 { padding-top: .6em; border-top: 1px solid var(--line); }
+h3 { margin: 1.4em 0 .4em; font-size: 1em; }
+li { margin: .25em 0; }
+kbd { padding: .05em .4em; border: 1px solid var(--line); border-radius: .3em; font: .85em ui-monospace, monospace; white-space: nowrap; }
+.lede { font-size: 1.15em; }
+.button { display: inline-block; padding: .55em 1.1em; border-radius: .4em; background: var(--brand); color: var(--brand-ink); font-weight: 600; text-decoration: none; }
+.button:hover { text-decoration: underline; }
+.button:focus-visible { outline-color: currentColor; box-shadow: 0 0 0 2px var(--brand); }
+figure { margin: 1.5em 0; }
+figure .shot { margin: 0; }
+figcaption { margin-top: .4em; color: var(--dim); font-size: .9em; }
 .release { margin: 1.5em 0; }
 .release h3 { margin-bottom: .3em; }
 .release-note, .notes-intro, .note { color: var(--dim); }
 .shot { display: block; margin: 1em 0; border: 1px solid var(--line); }
-.messages { border-collapse: collapse; }
+.messages { width: 100%; border-collapse: collapse; }
 .messages th, .messages td { padding: .3em .6em; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+.messages td:first-child { width: 36%; }
 summary { cursor: pointer; }
