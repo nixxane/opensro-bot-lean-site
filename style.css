@@ -7,8 +7,13 @@
 	:root { --fg: #ddd; --bg: #111; --mute: #9a9a9a; --line: #333; --link: #7cb2ff; --warn: #d29922; }
 }
 body { max-width: 64rem; margin: 0 auto; padding: 0 1rem 3rem; font: 16px/1.5 sans-serif; color: var(--fg); background: var(--bg); overflow-wrap: break-word; }
-/* the page is as wide as NIX Cloud's, but long text is easier to read in a narrower column */
+/* long guide and notes text reads better in a narrower column; the homepage is as wide as NIX Cloud's */
 main { max-width: 46rem; }
+body.home main { max-width: none; }
+body.home .shot { max-width: min(40rem, 100%); }
+dd { margin: 0 0 .6rem 1.5rem; }
+body.home table { width: auto; }
+body.home .messages td:first-child { width: auto; padding-right: 2rem; }
 a { color: var(--link); }
 /* keyboard focus looks the same on links and buttons */
 :focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }

@@ -15,7 +15,7 @@
 <link rel="icon" href="./favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="./style.css">
 </head>
-<body>
+<body class="home">
 <header>
 <b><a href="./" aria-current="page">NIX</a></b>
 <nav aria-label="Site">
@@ -26,57 +26,61 @@
 </nav>
 </header>
 <main>
-<h1>NIX, a bot for OpenSRO</h1>
-<p>NIX (the nixxane bot) is an open-source userscript for the browser game <a href="https://opensro.online/">OpenSRO</a>. It runs in your game tab: it hunts around a spot you choose, uses potions, lets your pet collect the loot, and goes to town to sell, repair and restock by itself.</p>
+<h1>NIX</h1>
+<p>A free, open-source bot for <a href="https://opensro.online/">OpenSRO</a> that runs in your game tab. It hunts, drinks potions, loots with your pet and does its own town trips.</p>
 <p><a class="button primary" href="https://raw.githubusercontent.com/nixxane/opensro-bot-lean/main/bot.lean.user.js">Install / update</a></p>
-<p class="mute">Needs <a href="https://www.tampermonkey.net/">Tampermonkey</a> or <a href="https://violentmonkey.github.io/">Violentmonkey</a> in your browser. <a href="https://github.com/nixxane/opensro-bot-lean/releases/latest">Latest release</a> · <a href="./notes.html">all patch notes</a></p>
+<p class="mute">Needs <a href="https://www.tampermonkey.net/">Tampermonkey</a> or <a href="https://violentmonkey.github.io/">Violentmonkey</a>. Updates itself. <a href="./notes.html">What's new</a></p>
 
-<figure>
-<img class="shot" src="guide/16-classic-skills.png" width="860" height="729" alt="NIX in the Classic window: a menu bar, HP, MP and EXP bars with the bot status, Start / stop, Return &amp; hunt and Stop all, the tabs down the left, the Skills tab's attack rotation in the middle, and session numbers and supplies on the right.">
-<figcaption>The Classic window, one of three layouts. The panel sits on top of the game and can be folded, hidden or minimised to an icon.</figcaption>
-</figure>
+<h2 id="install">How to start</h2>
+<ol>
+<li>Add Tampermonkey or Violentmonkey to your browser.</li>
+<li>Click <b>Install / update</b> above and confirm. Turn off other OpenSRO bot scripts.</li>
+<li>Reload the game. The <b>Setup</b> page in the panel shows what's missing: hunting spot, skills, potions, loot.</li>
+<li>Press <kbd>F8</kbd>.</li>
+</ol>
+<p>Stuck? The <a href="./guide.html">setup guide</a> has every step with screenshots.</p>
 
 <h2 id="features">What it does</h2>
 <ul>
-<li><b>Combat</b>: an attack rotation for each monster class, buffs and weapon imbue, around a hunting spot you save.</li>
-<li><b>Potions</b>: HP, MP and vigor potions at the thresholds you set, cure pills and pet recovery kits.</li>
-<li><b>Loot</b>: your pickup pet and your character collect drops while you fight, by your own rules for each kind of item.</li>
-<li><b>Town trips</b>: return scroll when potions run low or the bag fills up, then warehouse, selling, repair and potions, and a reverse scroll back to the hunt.</li>
-<li><b>Party</b>: heal, buff and resurrect party members, or follow one while hunting.</li>
-<li><b>Leveling</b>: picks hunting spots for your level and buys the next tier of NPC gear on town trips.</li>
-<li><b>Keeps going</b>: reconnects after a disconnect, walks back after a death and notices when it is stuck.</li>
-<li><b>More</b>: item alchemy, auto mastery, skills and stat points, a minimap, session stats, and settings you can share.</li>
+<li>Attack rotation per monster class, buffs and weapon imbue.</li>
+<li>HP, MP and vigor potions, cure pills, pet recovery kits.</li>
+<li>Pet and character loot, by your rules for each kind of item.</li>
+<li>Town trips: return scroll, warehouse, sell, repair, potions, reverse scroll back.</li>
+<li>Party: heal, buff, resurrect, follow.</li>
+<li>Leveling: hunting spots for your level, the next tier of NPC gear.</li>
+<li>Reconnects, walks back after a death, gets itself unstuck.</li>
+<li>Alchemy, auto mastery, skill and stat points, minimap, session stats.</li>
 </ul>
-<p>Settings are saved separately for each character. The <a href="https://github.com/nixxane/opensro-bot-lean/blob/main/docs/manual.md">manual</a> describes everything in detail.</p>
+<p>Settings are kept per character. Everything in detail: the <a href="https://github.com/nixxane/opensro-bot-lean/blob/main/docs/manual.md">manual</a>.</p>
 
-<h2 id="install">Install in a minute</h2>
-<ol>
-<li>Add <a href="https://www.tampermonkey.net/">Tampermonkey</a> or <a href="https://violentmonkey.github.io/">Violentmonkey</a> to your browser.</li>
-<li>Click <a href="https://raw.githubusercontent.com/nixxane/opensro-bot-lean/main/bot.lean.user.js"><b>Install / update</b></a> and confirm in the extension. Turn off any other OpenSRO bot script: two bots cannot run together.</li>
-<li>Reload the game. The NIX panel appears, and its <b>Setup</b> page lists what is still missing: save your hunting spot, choose skills, set potions and loot.</li>
-<li>Press <kbd>F8</kbd> to start.</li>
-</ol>
-<p>The <a href="./guide.html">setup guide</a> walks through every step with screenshots, including town trips and pet loot. The bot checks for updates itself and shows an <b>Update</b> button in the panel when a new version is out.</p>
-<p class="note">Safari on a Mac works with the free <a href="https://apps.apple.com/app/userscripts/id1463298887">Userscripts</a> app but is untested. iPhone and iPad are not supported.</p>
+<figure>
+<img class="shot" src="guide/16-classic-skills.png" width="860" height="729" alt="NIX in the Classic window: a menu bar, HP, MP and EXP bars with the bot status, Start / stop, Return &amp; hunt and Stop all, the tabs down the left, the Skills tab's attack rotation in the middle, and session numbers and supplies on the right.">
+<figcaption>The panel sits on top of the game. Fold it, hide it or shrink it to an icon.</figcaption>
+</figure>
 
 <h2 id="keys">Keys</h2>
 <table class="messages">
-<thead><tr><th>Key</th><th>What it does</th></tr></thead>
 <tbody>
-<tr><td><kbd>F8</kbd></td><td>Start / stop</td></tr>
-<tr><td><kbd>F7</kbd></td><td>Fold the panel</td></tr>
-<tr><td><kbd>Shift</kbd> + <kbd>F7</kbd></td><td>Hide / show the panel</td></tr>
-<tr><td><kbd>F6</kbd> or <b>×</b></td><td>Minimise the panel to an icon and bring it back; the bot keeps running</td></tr>
+<tr><td><kbd>F8</kbd></td><td>start / stop</td></tr>
+<tr><td><kbd>F7</kbd></td><td>fold the panel</td></tr>
+<tr><td><kbd>Shift</kbd> + <kbd>F7</kbd></td><td>hide / show the panel</td></tr>
+<tr><td><kbd>F6</kbd> or <b>×</b></td><td>shrink to an icon and back (the bot keeps running)</td></tr>
 </tbody>
 </table>
 
-<h2 id="help">Help</h2>
-<ul>
-<li><a href="https://discord.gg/C8TgkychSc"><b>Discord</b></a>: questions, suggestions and bug reports, and every new version is announced there. The <b>Discord</b> button at the top of the panel opens the same invite.</li>
-<li><b>Settings → Send bug report</b> in the panel shows a preview of a diagnostics report (no names, chat or locations). Nothing is sent until you press <b>Send to GitHub</b>, and the report becomes a public issue there.</li>
-<li>If something does not work, the status line at the top of the panel says what the bot is waiting for; the guide <a href="./guide.html#problems">explains the common messages</a>.</li>
-<li>You can also <a href="https://github.com/nixxane/opensro-bot-lean/issues">open an issue on GitHub</a>.</li>
-</ul>
+<h2 id="faq">FAQ</h2>
+<dl>
+<dt>Does it cost anything?</dt>
+<dd>No. It's free and open source (<a href="https://github.com/nixxane/opensro-bot-lean/blob/main/LICENSE">GPL-2.0-or-later</a>).</dd>
+<dt>Which browsers?</dt>
+<dd>Chrome, Firefox, Edge and others with Tampermonkey or Violentmonkey. Safari on a Mac with the free <a href="https://apps.apple.com/app/userscripts/id1463298887">Userscripts</a> app (untested). Not on iPhone or iPad.</dd>
+<dt>Can it run while my PC is off?</dt>
+<dd>Not in the browser. <a href="https://run.nixbot.lol/">NIX Cloud</a> (paid) runs your characters on our servers around the clock: export a full backup from the panel and upload it there.</dd>
+<dt>Something isn't working.</dt>
+<dd>The status line at the top of the panel says what the bot is waiting for; the guide <a href="./guide.html#problems">explains the common messages</a>. Or ask on <a href="https://discord.gg/C8TgkychSc">Discord</a>.</dd>
+<dt>How do I report a bug?</dt>
+<dd>Settings → <b>Send bug report</b> in the panel. You see the report first (no names, chat or locations), and nothing is sent until you press <b>Send to GitHub</b>, where it becomes a public issue.</dd>
+</dl>
 </main>
 <footer>
 <nav aria-label="More">
