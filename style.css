@@ -1,32 +1,43 @@
-:root { color-scheme: light dark; --dim: #595959; --line: #8886; --link: #0a55b5; --brand: #263f31; --brand-ink: #dfc999; }
-@media (prefers-color-scheme: dark) { :root { --dim: #a8a8a8; --link: #8ab4f8; } }
-body { max-width: 46em; margin: 0 auto; padding: 1em; font: 1em/1.55 system-ui, sans-serif; overflow-wrap: break-word; }
+/* NIX. One stylesheet, system fonts, light/dark from the OS. Same look as the NIX Cloud site. */
+:root {
+	color-scheme: light dark;
+	--fg: #111; --bg: #fff; --mute: #555; --line: #ccc; --link: #0645ad; --warn: #9a6700;
+}
+@media (prefers-color-scheme: dark) {
+	:root { --fg: #ddd; --bg: #111; --mute: #9a9a9a; --line: #333; --link: #7cb2ff; --warn: #d29922; }
+}
+body { max-width: 64rem; margin: 0 auto; padding: 0 1rem 3rem; font: 16px/1.5 sans-serif; color: var(--fg); background: var(--bg); overflow-wrap: break-word; }
+/* the page is as wide as NIX Cloud's, but long text is easier to read in a narrower column */
+main { max-width: 46rem; }
 a { color: var(--link); }
+/* keyboard focus looks the same on links and buttons */
 :focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
-header, footer { margin: 0 0 1.5em; color: var(--dim); }
-footer { margin: 2.5em 0 0; padding-top: 1em; border-top: 1px solid var(--line); font-size: .9em; }
-footer p { margin: .5em 0 0; }
-nav { display: flex; flex-wrap: wrap; gap: .3em 1.2em; margin: 1em 0; }
-header nav { margin: 0; }
-nav [aria-current] { color: inherit; font-weight: 600; text-decoration: none; }
+h1, h2, h3 { line-height: 1.2; }
+h1 { font-size: 1.6rem; }
+h2 { font-size: 1.2rem; margin-top: 2rem; }
+h3 { font-size: 1rem; margin: 1.5rem 0 .4rem; }
+header { display: flex; flex-wrap: wrap; gap: .25rem 1rem; align-items: baseline; padding: .75rem 0; border-bottom: 1px solid var(--line); margin-bottom: 1.5rem; }
+header b a { color: var(--fg); text-decoration: none; }
+/* taller links are easier to tap when a menu wraps on a phone */
+nav a { display: inline-block; padding: .15rem 0; }
+nav a[aria-current] { color: var(--fg); font-weight: bold; text-decoration: none; }
+footer { margin-top: 3rem; padding-top: .75rem; border-top: 1px solid var(--line); color: var(--mute); font-size: .9rem; }
+footer p { margin: .5rem 0 0; }
+li { margin: .25rem 0; }
 img { max-width: 100%; height: auto; }
-h1 { margin: .5em 0 .4em; font-size: 1.9em; line-height: 1.2; }
-h2 { margin: 1.6em 0 .5em; font-size: 1.35em; line-height: 1.25; }
-h2[id], #patch-notes > h2 { padding-top: .6em; border-top: 1px solid var(--line); }
-h3 { margin: 1.4em 0 .4em; font-size: 1em; }
-li { margin: .25em 0; }
-kbd { padding: .05em .4em; border: 1px solid var(--line); border-radius: .3em; font: .85em ui-monospace, monospace; white-space: nowrap; }
-.lede { font-size: 1.15em; }
-.button { display: inline-block; padding: .55em 1.1em; border-radius: .4em; background: var(--brand); color: var(--brand-ink); font-weight: 600; text-decoration: none; }
-.button:hover { text-decoration: underline; }
-figure { margin: 1.5em 0; }
+kbd { padding: 0 .3rem; border: 1px solid var(--line); font-family: monospace; font-size: .9rem; white-space: nowrap; }
+a.button { display: inline-block; box-sizing: border-box; min-height: 2.25rem; padding: .35rem .9rem; border: 1px solid var(--fg); background: var(--bg); color: var(--fg); line-height: 1.5rem; text-decoration: none; }
+a.button.primary { background: var(--fg); color: var(--bg); }
+.mute, .notes-intro, .release-note, figcaption { color: var(--mute); }
+.note { border-left: 3px solid var(--warn); padding: .25rem .75rem; }
+figure { margin: 1.5rem 0; }
 figure .shot { margin: 0; }
-figcaption { margin-top: .4em; color: var(--dim); font-size: .9em; }
-.release { margin: 1.5em 0; }
-.release h3 { margin-bottom: .3em; }
-.release-note, .notes-intro, .note { color: var(--dim); }
-.shot { display: block; margin: 1em 0; border: 1px solid var(--line); }
-.messages { width: 100%; border-collapse: collapse; }
-.messages th, .messages td { padding: .3em .6em; border: 1px solid var(--line); text-align: left; vertical-align: top; }
+figcaption { margin-top: .4rem; font-size: .9rem; }
+.shot { display: block; margin: 1rem 0; border: 1px solid var(--line); }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; vertical-align: top; padding: .35rem .6rem; border-bottom: 1px solid var(--line); }
+th { font-weight: normal; color: var(--mute); }
 .messages td:first-child { width: 36%; }
+.release { margin: 1.5rem 0; }
+.release ul, .release p { margin: .4rem 0; }
 summary { cursor: pointer; }
