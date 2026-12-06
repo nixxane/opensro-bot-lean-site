@@ -19,7 +19,6 @@ kbd { padding: .05em .4em; border: 1px solid var(--line); border-radius: .3em; f
 .lede { font-size: 1.15em; }
 .button { display: inline-block; padding: .55em 1.1em; border-radius: .4em; background: var(--brand); color: var(--brand-ink); font-weight: 600; text-decoration: none; }
 .button:hover { text-decoration: underline; }
-.button:focus-visible { outline-color: currentColor; box-shadow: 0 0 0 2px var(--brand); }
 figure { margin: 1.5em 0; }
 figure .shot { margin: 0; }
 figcaption { margin-top: .4em; color: var(--dim); font-size: .9em; }
