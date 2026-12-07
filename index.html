@@ -40,7 +40,8 @@
 <li>Open the character's <b>Bot settings</b> and choose <b>Import bot-lean backup</b>.</li>
 <li>Close the game tab. Press <b>Start</b>.</li>
 </ol>
-<p class="mute">Windows: the app isn't signed yet, so SmartScreen may say "Windows protected your PC". Click <b>More info</b>, then <b>Run anyway</b>. Linux: <code>chmod +x</code> the file first; the window needs WebKitGTK 4.1 (<code>sudo apt install libwebkit2gtk-4.1-0</code>). macOS: the app isn't signed, so the first time right-click it and choose <b>Open</b>.</p>
+<p class="mute">Windows: the app isn't signed yet, so SmartScreen may say "Windows protected your PC". Click <b>More info</b>, then <b>Run anyway</b>. Linux: <code>chmod +x</code> the file first; the window needs WebKitGTK 4.1 (<code>sudo apt install libwebkit2gtk-4.1-0</code>).</p>
+<p class="mute">macOS: the app isn't signed. Make it runnable with <code>chmod +x nix-deck-aarch64-apple-darwin</code>, open it once, then go to System Settings → Privacy &amp; Security and click <b>Open Anyway</b>. Or skip that with <code>xattr -d com.apple.quarantine nix-deck-aarch64-apple-darwin</code>.</p>
 
 <h2 id="browser">The browser bot</h2>
 <p>A free, open-source bot for <a href="https://opensro.online/">OpenSRO</a> that runs in your game tab. It hunts, drinks potions, loots with your pet and does its own town trips.</p>
