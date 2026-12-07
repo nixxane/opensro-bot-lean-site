@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="NIX is an open-source userscript bot for the browser game OpenSRO: hunting, potions, pet loot and town trips. Install it in a minute.">
+<meta name="description" content="NIX: free, open-source bots for OpenSRO. nixbot, the desktop app that runs your characters without a game tab, and a browser userscript.">
 <title>NIX · OpenSRO bot</title>
 <link rel="canonical" href="https://nixbot.lol/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="NIX">
 <meta property="og:title" content="NIX · OpenSRO bot">
-<meta property="og:description" content="An open-source userscript bot for OpenSRO: hunting, potions, pet loot and town trips.">
+<meta property="og:description" content="nixbot is out: the free, open-source OpenSRO bot that runs without a game tab. Windows, Linux, macOS.">
 <meta property="og:url" content="https://nixbot.lol/">
 <meta property="og:image" content="https://nixbot.lol/guide/16-classic-skills.png">
 <link rel="icon" href="./favicon.svg" type="image/svg+xml">
@@ -22,16 +22,32 @@
 <a href="./guide.html">Setup guide</a> |
 <a href="./notes.html">Patch notes</a> |
 <a href="https://discord.gg/C8TgkychSc">Discord</a> |
-<a href="https://github.com/nixxane/opensro-bot-lean">GitHub</a>
+<a href="https://github.com/nixxane/nixbot">GitHub</a>
 </nav>
 </header>
 <main>
 <h1>NIX</h1>
+<h2 id="nixbot">nixbot: the bot without the browser tab</h2>
+<p>The desktop app. It logs your characters in by itself, with no game tab open, and runs them all from one window. Free and open source.</p>
+<p><a class="button primary" href="https://github.com/nixxane/nixbot/releases/latest/download/nix-deck-x86_64-pc-windows-msvc.exe">Download for Windows</a>
+<a class="button" href="https://github.com/nixxane/nixbot/releases/latest/download/nix-deck-x86_64-unknown-linux-gnu">Linux</a>
+<a class="button" href="https://github.com/nixxane/nixbot/releases/latest/download/nix-deck-aarch64-apple-darwin">macOS (Apple Silicon)</a></p>
+<p class="mute"><a href="https://github.com/nixxane/nixbot/releases/latest">All files and checksums</a> | <a href="https://github.com/nixxane/nixbot">Source code</a>. Updates itself.</p>
+<p>Move over from the browser bot in four steps:</p>
+<ol>
+<li>In the browser panel, press <b>Export full backup (with my positions)</b>.</li>
+<li>Run <b>nix-deck</b> and press <b>+ Add account</b>.</li>
+<li>Open the character's <b>Bot settings</b> and choose <b>Import bot-lean backup</b>.</li>
+<li>Close the game tab. Press <b>Start</b>.</li>
+</ol>
+<p class="mute">Linux: <code>chmod +x</code> the file first; the window needs WebKitGTK 4.1 (<code>sudo apt install libwebkit2gtk-4.1-0</code>). macOS: the app isn't signed, so the first time right-click it and choose <b>Open</b>.</p>
+
+<h2 id="browser">The browser bot</h2>
 <p>A free, open-source bot for <a href="https://opensro.online/">OpenSRO</a> that runs in your game tab. It hunts, drinks potions, loots with your pet and does its own town trips.</p>
 <p><a class="button primary" href="https://raw.githubusercontent.com/nixxane/opensro-bot-lean/main/bot.lean.user.js">Install / update</a></p>
 <p class="mute">Needs <a href="https://www.tampermonkey.net/">Tampermonkey</a> or <a href="https://violentmonkey.github.io/">Violentmonkey</a>. Updates itself. <a href="./notes.html">What's new</a></p>
 
-<h2 id="install">How to start</h2>
+<h3 id="install">How to start</h3>
 <ol>
 <li>Add Tampermonkey or Violentmonkey to your browser.</li>
 <li>Click <b>Install / update</b> above and confirm. Turn off other OpenSRO bot scripts.</li>
@@ -71,11 +87,13 @@
 <h2 id="faq">FAQ</h2>
 <dl>
 <dt>Does it cost anything?</dt>
-<dd>No. It's free and open source (<a href="https://github.com/nixxane/opensro-bot-lean/blob/main/LICENSE">GPL-2.0-or-later</a>).</dd>
+<dd>No. Both are free and open source: nixbot under <a href="https://github.com/nixxane/nixbot/blob/main/LICENSE">AGPL-3.0</a>, the browser bot under <a href="https://github.com/nixxane/opensro-bot-lean/blob/main/LICENSE">GPL-2.0-or-later</a>.</dd>
 <dt>Which browsers?</dt>
 <dd>Chrome, Firefox, Edge and others with Tampermonkey or Violentmonkey. Safari on a Mac with the free <a href="https://apps.apple.com/app/userscripts/id1463298887">Userscripts</a> app (untested). Not on iPhone or iPad.</dd>
+<dt>Browser bot or nixbot?</dt>
+<dd>The same bot and the same settings. nixbot needs no game tab and runs many characters at once; the browser bot needs nothing installed.</dd>
 <dt>Can it run while my PC is off?</dt>
-<dd>Not in the browser. <a href="https://run.nixbot.lol/">NIX Cloud</a> (paid) runs your characters on our servers around the clock: export a full backup from the panel and upload it there.</dd>
+<dd>Not on your PC. <a href="https://run.nixbot.lol/">NIX Cloud</a> (paid) runs your characters on our servers around the clock: export a full backup from the panel and upload it there.</dd>
 <dt>Something isn't working.</dt>
 <dd>The status line at the top of the panel says what the bot is waiting for; the guide <a href="./guide.html#problems">explains the common messages</a>. Or ask on <a href="https://discord.gg/C8TgkychSc">Discord</a>.</dd>
 <dt>How do I report a bug?</dt>
